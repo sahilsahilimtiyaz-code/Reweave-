@@ -1,0 +1,9 @@
+#!/data/user/0/com.hm.ide/files/usr/bin/bash
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+for py in "${REWEAVE_PYTHON:-}" "$HOME/runtime/bin/python3" /usr/bin/python3 /usr/local/bin/python3; do
+    if [ -n "${py:-}" ] && [ -x "$py" ]; then
+        exec "$py" "$DIR/reweave.py" "$@"
+    fi
+done
+python3 "$DIR/reweave.py" "$@"

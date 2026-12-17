@@ -1,0 +1,24 @@
+# Generated scan outputs and test artifacts
+build/
+recovered/
+out/
+*.apk
+*.aab
+*.obb
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Vendored binaries require license review before committing
+tools/
+
+# OS / editors
+.DS_Store
+*~
+
+# Internal agent notes
+.agent-progress.md
